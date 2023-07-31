@@ -1,1 +1,10 @@
-Welcome to the sitTools wiki!
+歡迎查閱 sitTools 的 wiki
+
+sitTools 是勝和科技公司開發的內部專案使用工具函式模組。
+
+sitTools 包含以下子模組:
+* gTools
+* cTools
+* sTools
+
+詳情請參閱各子模組的說明頁面。
