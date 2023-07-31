@@ -6,7 +6,7 @@
 呼叫後回傳日期字串，例如： 2023-07-20-14:30:26
 
 範例:  
-```Python
+```python
 from sitTools import gTools as gt
 
 gt.d_stamp()
@@ -16,3 +16,17 @@ gt.d_stamp()
 '2023-07-31 12:18:43'
 ```
 
+## tar_file(s_path, t_path)
+指定來源與目標的完整絕對路徑，呼叫後會將指定檔案壓縮為 .gz 格式的壓縮檔，並會在壓縮檔名上加入壓縮的日期字串。
+
+範例:
+```python
+from sitTools import gTools as gt
+
+gt.tar_file('/tmp/test_tar.txt', '/tmp/')
+```
+執行結果:
+```bash
+# ls -al /tmp | grep gz
+-rw-r--r--  1 root root   210 Jul 31 15:26 test_tar.txt_20230731.tar.gz
+```
