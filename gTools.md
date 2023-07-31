@@ -30,3 +30,14 @@ gt.tar_file('/tmp/test_tar.txt', '/tmp/')
 # ls -al /tmp | grep gz
 -rw-r--r--  1 root root   210 Jul 31 15:26 test_tar.txt_20230731.tar.gz
 ```
+
+## trc_file()
+清空指定檔案內容，呼叫時在函式中帶入目標檔案的完整絕對路徑。
+
+範例:
+```python
+from sitTools import gTools as gt
+
+gt.trc_file('/tmp/test_tar.txt')
+```
+
