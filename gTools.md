@@ -41,3 +41,22 @@ from sitTools import gTools as gt
 gt.trc_file('/tmp/test_tar.txt')
 ```
 
+## s_mail()
+自訂信件內容並傳送電子郵件，郵件內容以字典類型變數帶入函式中
+
+範例:
+```python
+from sitTools import gTools as gt
+
+send = {
+'smtp': '192.168.7.7', #環境內的 SMTP 伺服器主機名稱或 IP
+'from': 'test_sender@gmail.com', #寄件者
+'to': 'test_rcv@gmail.com', #收件者
+'subj': '[Alert] This is a test mail.', #信件主旨
+'Content': 'This mail is a test mail with content.', #信件主要內文
+'file_path': '/tmp/test_upload.bmp', #要上傳的本機檔案
+'file_name': 'Alert_show.bmp' #附件在 mail 中顯示的檔名
+}
+
+gt.s_mail(send)
+```
