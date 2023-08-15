@@ -99,4 +99,11 @@ from sitTools import gTools as gt
 gt.dt_check(day)
 ```
 
+## f_rounding()
+呼叫函式並帶入浮點數，取得指定位數四捨五入後的結果
 
+```python
+from sitTools import gTools as gt
+
+gt.f_rounding(3.14159, 2)
+```
