@@ -60,3 +60,14 @@ send = {
 
 gt.s_mail(send)
 ```
+
+## f_modifydays()
+計算檔案最後修改時間至今有幾日
+
+範例:
+```python
+from sitTools import gTools as gt
+
+f_modifydays(/tmp/test_func.txt)
+
+```
