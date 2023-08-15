@@ -116,8 +116,9 @@ from sitTools import gTools as gt
 
 test_dic = {
     'nmae': 'Joy',
-    ''
+    'gender': 'male',
+    'city': 'New York'
 }
 
-gt.key_found
+gt.key_found(test_dic, 'Joy')
 ```
