@@ -68,6 +68,23 @@ gt.s_mail(send)
 ```python
 from sitTools import gTools as gt
 
-f_modifydays(/tmp/test_func.txt)
+gt.f_modifydays(/tmp/test_func.txt)
 
 ```
+## l_tolist()
+讀取檔案內容並轉換為串列(list), 每一行做為一個串列元素
+
+```python
+from sitTools import gTools as gt
+
+gt.l_tolist(/tmp/convert_2list.txt)
+```
+## csv_todict()
+讀取 CSV 格式檔案並將內容轉換為字典類型變數
+
+```python
+from sitTools import gTools as gt
+
+gt.csv_todict(/tmp/csv_2tict.csv)
+```
+
