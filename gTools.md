@@ -88,10 +88,10 @@ from sitTools import gTools as gt
 gt.csv_todict(/tmp/csv_2tict.csv)
 ```
 ## dt_check()
-透過指定欄位可取得目前日期時間的相關數值.
-你可以指定要取得目前是幾點? 幾日? 禮拜幾? 幾月?
-可接受欄位: hour, day, week, month
-每次呼叫只能指定一個欄位
+透過指定欄位可取得目前日期時間的相關數值.  
+你可以指定要取得目前是幾點? 幾日? 禮拜幾? 幾月?  
+可接受欄位: hour, day, week, month  
+每次呼叫只能指定一個欄位  
 
 ```python
 from sitTools import gTools as gt
