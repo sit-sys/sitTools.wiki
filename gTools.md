@@ -107,3 +107,17 @@ from sitTools import gTools as gt
 
 gt.f_rounding(3.14159, 2)
 ```
+
+## key_found()
+呼叫函式在帶入的字典類型變數中尋找 key 值
+
+```python
+from sitTools import gTools as gt
+
+test_dic = {
+    'nmae': 'Joy',
+    ''
+}
+
+gt.key_found
+```
