@@ -122,3 +122,13 @@ test_dic = {
 
 gt.key_found(test_dic, 'Joy')
 ```
+
+## read_ini()
+讀取自定義的 ini 檔案並取得檔案內的設定值
+
+```python
+from sitTools import gTools as gt
+
+gt.read_ini('/tmp/test.ini')
+```
+
